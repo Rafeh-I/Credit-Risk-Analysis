@@ -29,7 +29,7 @@ Credit-Risk-Analysis/
 - **682 loans** across 8 Czech regions, 1993–1998
 - **76 defaults** (11.1% default rate)
 - Raw tables: `loan`, `account`, `transaction`, `client`, `disp`, `district`
-- Source: [PKDD 1999 Discovery Challenge](https://www.kaggle.com/datasets/nitamontana/berka-dataset)
+- Source: [PKDD 1999 Discovery Challenge](https://webpages.charlotte.edu/mirsad/itcs6265/group1/domain.html)
 ---
 
 ## Pipeline Overview
